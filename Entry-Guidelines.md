@@ -1,6 +1,6 @@
 ## Project Title:
 
-Mobile application of Safety, Health, Environment & Quality (SHEQ)
+Mobile Application of Safety, Health, Environment & Quality (SHEQ)
 
 ## Project Background:
 
@@ -17,11 +17,12 @@ Mobile application of Safety, Health, Environment & Quality (SHEQ)
 4. The project can be individual or group with no more than 5 members.
 
 ## Project Duration:
-1. Registration Period: 18<sup>th</sup> February 2018 – 1<sup>st</sup> March 2018  
+1. Registration Period: 3<sup>rd</sup> March 2018 – 14<sup>th</sup> March 2018  
 (Minimum 5 groups of students participated)
-2. Development Period: After Register – 19<sup>th</sup> April 2018
+2. Development Period: After Register – 23<sup>rd</sup> April 2018
+3. Dateline for Submission: 23<sup>rd</sup> April 2018
 
-## Awards of IT project:
+## Grand Prizes:
 #### 1<sup>st</sup> prize - `RM 2000.00` + Certificate issued by STWA   
 #### 2<sup>nd</sup> prize - `RM 1000.00` + Certificate issued by STWA   
 #### 3<sup>rd</sup> prize - `RM 500.00` + Certificate issued by STWA    
